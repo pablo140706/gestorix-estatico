@@ -70,6 +70,11 @@ function rutaDeMaestro(nombre) {
   return slug ? "/maestro/" + slug : null;
 }
 
+function hrefMaestro(nombre) {
+  const r = rutaDeMaestro(nombre);
+  return r ? _urlConVista(r, false) : "#";
+}
+
 // ---------- leer la dirección (modo estático: parámetro ?v=...) ----------
 function rutaActual() {
   const sp = new URLSearchParams(location.search);
